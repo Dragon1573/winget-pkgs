@@ -10,6 +10,8 @@ on:
 permissions:
   # Allow the workflow to push changes to the repository
   contents: write
+  # Allow the workflow itself to modify definitions
+  actions: write
 
 jobs:
   sync:
